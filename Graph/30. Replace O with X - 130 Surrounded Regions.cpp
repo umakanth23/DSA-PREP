@@ -3,7 +3,7 @@
 
 //Leetcode : 130.Surrounded Regions
 // Link : https://leetcode.com/problems/surrounded-regions/
-// Company asked : Microsoft, Amazon, Adobe, Facebook, Google,
+// Company asked : Microsoft, Amazon, Adobe, Facebook, Google, Salesforce
 
 class Solution {
 public:
