@@ -4,7 +4,7 @@
 
 class Solution {
   public:
-    int minValue(Node* root) {
+    int maxValue(Node* root) {
         // code here
         if(root == NULL)
             return INT_MAX;
@@ -12,6 +12,6 @@ class Solution {
         {
             return root->data;
         }
-        return minValue(root->right);
+        return maxValue(root->right);
     }
 };
