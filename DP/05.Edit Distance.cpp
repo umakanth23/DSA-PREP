@@ -1,4 +1,4 @@
-//Link:
+//Link: https://leetcode.com/problems/edit-distance/description/
 
 /*
     Recursive Approach : 
@@ -79,7 +79,7 @@ public:
                 }
                 else
                 {
-                    dp[i][j] = 1+ min({dp[i][j-1],dp[i-1][j-1],dp[i-1][j]}); //if the characters are different, we need to perform an operation. We take the minimum of the three possible operations (insert, replace, remove) and add 1 to account for the current operation.
+                    dp[i][j] = 1+ min({dp[i][j-1],dp[i-1][j-1],dp[i-1][j]}); //
                 }
             }
         }
